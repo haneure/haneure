@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Chris
 <img src="https://komarev.com/ghpvc/?username=haneure&color=red&style=for-the-badge"/>
-I'm a software engineer with a strong foundation in backend development, DevOps, and full-stack flexibility. I build reliable payment systems, APIs, and scalable web applications using Laravel, Python, and Go as my primary stack. I’ve also contributed to frontend projects with Vue.js and React. Recently, I’ve been building AI-focused SaaS tools with TypeScript and Next.js to further expand my expertise in scalable full-stack development.
+I'm a software engineer with a strong foundation in backend development, DevOps, and full-stack flexibility. I build reliable payment systems, APIs, and scalable web applications using Laravel, Python, and Go as my primary stack. I’ve also contributed to frontend projects with Vue.js and React. Recently, I’ve been focusing more on some cloud stuffs: DevOps (docker, kubernetes) and learning Go and Rust!
 
 # 🏢 Experiences
 | Roles | Company | Duration |
